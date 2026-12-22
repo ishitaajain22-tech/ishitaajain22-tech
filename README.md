@@ -1,6 +1,6 @@
 <!-- Replace the image filename below with your chosen banner's exact filename -->
 <p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Ishita Jain — Developer Portfolio"/>
+  <img src="assets/profile-banner.svg" width="100%" alt="Ishita Jain — Developer Portfolio"/>
 </p>
 
 <h3 align="center">Software Engineering × Applied AI</h3>
