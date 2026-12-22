@@ -1,104 +1,204 @@
-<h1 align="center">Ishita Jain</h1>
-<h3 align="center">Machine Learning Engineer in the making · Satellite & Geospatial AI · Research</h3>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ishita-jain22/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:ishitaajain22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.kaggle.com/ishitaj22"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
-</p>
 
----
+\<h3 align="center">Software Engineering × Applied AI\</h3>
 
-## 🎯 At a Glance
+\<p align="center">   \<b>Tech Intern @ Wissen Technology\</b> · Computer Science & Engineering @ LPU \</p>
 
-| | |
-|---|---|
-| **Looking for** | ML / Data Science / Applied AI internships and entry-level roles |
-| **Strongest at** | End-to-end ML: data pipeline → modelling → honest evaluation → API/CLI delivery |
-| **Domain depth** | Satellite imagery (Sentinel-1/2), agriculture, energy, financial-crime analytics |
-| **Research** | Original diffusion-model work on cloud removal, written as an IEEE-format paper |
-| **Habit that sets me apart** | Leakage audits, chronological splits, model cards, and documenting where models fail |
+\<p align="center">   \<a href="[https://www.linkedin.com/in/ishita-jain-8091581b2/](https://www.linkedin.com/in/ishita-jain-8091581b2/)">LinkedIn\</a> ·   \<a href="mailto\:ishitaajain22\@gmail.com">Email\</a> ·   \<a href="[https://www.kaggle.com/ishitaj22](https://www.kaggle.com/ishitaj22)">Kaggle\</a> \</p>
 
 ---
 
-## 📈 Results at a Glance
+## About Me
 
-| Project | What it does | Headline result |
-|---|---|---|
-| 🌫️ **SpecDiff** | Spectrally-constrained diffusion for satellite cloud removal | **S-SSIM 0.8234**, PSNR 33.61, **18.8% lower NDVI error** vs Stage 1 |
-| ⚡ **Grid ML** | Predicts gas-turbine energy yield from sensor data | **R² 0.983**, MAE 1.53 MWh, **47% better** than baseline |
-| 🌾 **Bhoomi** | Crop monitoring + irrigation advice for a Punjab command area | Sentinel-1/2 fusion, 2 classifiers, validated against PAU guidelines |
-| 🏧 **SIH260184** | Predicts likely ATM cash-out locations for cybercrime response | Ranking model on 34+ leakage-safe features *(in progress)* |
+Hi, I'm **Ishita Jain** — a developer passionate about building intelligent applications at the intersection of software engineering and artificial intelligence.
 
----
+Currently working as a **Tech Intern at Wissen Technology**, where I get to work on real-world engineering problems involving backend systems, data workflows, semantic architectures and AI-powered solutions.
 
-## 🧪 Featured Projects
+My interests span the complete development lifecycle: understanding problems, designing systems, building models, integrating AI capabilities and engineering solutions that are reliable and useful.
 
-### 1. SpecDiff: Cloud Removal That Preserves Spectral Truth
-**Problem:** Clouds block optical satellite imagery, and most generative fixes look plausible but corrupt vegetation indices like NDVI, which downstream analysis depends on.
-**What I built:**
-- **Spectral Index Preservation Loss (SIPL)**, applied at every denoising timestep of a diffusion model
-- **Spectral-SSIM (S-SSIM)**, a composite metric that measures spectral fidelity, not just pixel similarity
-- 9-channel U-Net (33.6M params), two-stage training on SEN12MS-CR (Sentinel-1 radar + Sentinel-2 optical)
+- Building backend services and intelligent applications.
+- Exploring LLMs, RAG systems and agentic AI architectures.
+- Developing machine learning and deep learning solutions.
+- Working with structured data, semantic layers and data platforms.
+- Exploring research problems in generative AI and remote sensing.
 
-**Result:** S-SSIM **0.8234**, PSNR **33.61**, SSIM **0.735**, NDVI MAE **0.048** (an **18.8% reduction** from Stage 1)
-**Engineering:** Handled API failures, corrupted files and session limits in the data pipeline.
-**Stack:** `PyTorch` `Diffusion Models` `Sentinel-1/2` `Kaggle` `LaTeX`
+## Technical Skills
 
----
+**Programming Languages**
 
-### 2. Bhoomi: Crop Monitoring & Irrigation Advisory *(ISRO Hackathon 2025)*
-**Problem:** Farmers in Punjab need timely, field-level irrigation guidance.
 
-**What I built:** A full-stack system that fuses Sentinel-1 + Sentinel-2, classifies crops (including rice vs wheat) with Random Forests, detects crop phenology, and runs a water-balance advisory engine.
 
-**Rigor:** Recommendations cross-checked against Punjab Agricultural University guidelines; ground-truth points hand-extracted via Google Earth Engine.
-**Stack:** `Python` `Google Earth Engine` `Random Forest` `Remote Sensing`
+\
 
----
 
-### 3. Gas Turbine Energy Yield Prediction *(ML for the Power Grid)*
-**Problem:** Predict turbine energy yield (MWh) from 8 sensor readings.
-**Decisions that mattered:**
-- Excluded **CO and NOx**, which are measured post-combustion at the same timestamp as the target (**data leakage**)
-- Used a **chronological split**, not a shuffled one
-- Reported failure modes: heteroscedastic residuals at high load and degraded accuracy outside the trained −5°C to 32°C range
+**AI / Machine Learning**
 
-**Result:** Random Forest MAE **1.53 MWh**, R² **0.983**, versus Linear Regression MAE 2.90 (**47% improvement**)
-**Deliverables:** Model card + a plain-language summary for a non-technical plant manager.
-**Stack:** `scikit-learn` `Pandas` `Time-series` `Model Cards`
 
----
 
-### 5. More Builds
-- 🎞️ **SlideFlow AI:** Chrome extension (Manifest V3) for voice and typed control of Google Slides using Web Speech API, Slides REST API, OAuth and Gemini. 
-- 🧑‍💻 **Intelligent Code Reviewer & Explainer:** CLI tool using the Gemini API with validated structured output and rich terminal rendering. 
-- 🔌 **Task API:** CRUD REST API in FastAPI with custom error handling and Swagger docs.
+
+
+\
+
+
+**Backend & Data Engineering**
+
+
+
+
+\
+
+
+**Data Science & Geospatial AI**
+
+
+
+\
+
 
 ---
 
-## 🛠️ Skills
+## Experience
 
-| Area | Tools |
-|---|---|
-| **ML / DL** | PyTorch, scikit-learn, LightGBM, XGBoost, Random Forests, diffusion models, U-Net |
-| **Data** | Pandas, NumPy, feature engineering, leakage-safe validation, time-series splits |
-| **Geospatial** | Google Earth Engine, Sentinel-1/2, NDVI & spectral indices, GeoPackage data |
-| **Engineering** | Python, FastAPI, REST APIs, CLI tools, Chrome extensions (JS), Git |
-| **Research** | LaTeX / IEEE papers, ablation-minded evaluation, metric design |
-| **Languages** | Python, JavaScript, Java |
+### Tech Intern — Wissen Technology
 
----
+Working on enterprise-oriented software engineering and AI workflows.
 
-## 🧭 How I Work
+**Areas of contribution and technical work:**
 
-- **I check for leakage first.** If a feature wouldn't exist at prediction time, it's out.
-- **I report failure modes**, not only the best number. Every model gets limitations written down.
-- **I explain results to non-technical people**, including plant managers and farmers.
-- **I ship**: models behind APIs, CLIs and extensions, not just notebooks.
+- **Semantic Data Workflows:** Working on mapping heterogeneous structured datasets into a consistent semantic representation through canonical models, crosswalk mappings and resolved views.
+- **Data Lineage & Traceability:** Exploring source-level traceability, mapping confidence and validation to improve the reliability of data-driven answers.
+- **Enterprise AI:** Working with AI-enabled workflows and the integration of structured data with intelligent applications.
+- **Fee Negotiation Engine:** Working on business calculation workflows to evaluate fee scenarios and support negotiation decisions.
+- **Engineering Quality:** Contributing to testing, edge-case handling and modular architecture.
+
+**Technologies:** Python · SQL · Snowflake · Backend Engineering · Applied AI
 
 ---
 
-<p align="center">
-  <b>Let's talk.</b> I'm happy to walk through any project, the metrics, and what I'd do differently.<br/>
-</p>
+## Featured Projects
+
+### 01. SpecDiff — Spectrally-Constrained Diffusion for Satellite Cloud Removal
+
+A research-driven deep learning project addressing cloud removal in satellite imagery while preserving the spectral information needed for reliable downstream analysis.
+
+**What makes it interesting:**
+
+- Developed a two-stage diffusion-based architecture.
+- Designed Spectral Index Preservation Loss (SIPL).
+- Introduced Spectral-SSIM (S-SSIM) to evaluate spectral fidelity.
+- Worked with Sentinel-1 and Sentinel-2 imagery from SEN12MS-CR.
+- Focused on preserving vegetation-related information rather than generating visually plausible images alone.
+
+**Reported Results:**
+
+| Metric               | Result |
+| -------------------- | -----: |
+| S-SSIM               | 0.8234 |
+| PSNR                 |  33.61 |
+| SSIM                 |  0.735 |
+| NDVI MAE             |  0.048 |
+| NDVI error reduction |  18.8% |
+
+**Stack:** Python · PyTorch · Diffusion Models · U-Net · Remote Sensing
+
+### 02. Bhoomi — Crop Monitoring & Irrigation Advisory
+
+An agricultural intelligence solution developed for ISRO Hackathon 2025, focused on providing crop monitoring and irrigation guidance for agricultural regions.
+
+- Combined Sentinel-1 radar and Sentinel-2 optical imagery.
+- Implemented crop classification using Random Forest.
+- Developed crop phenology monitoring.
+- Built a water-balance-based irrigation advisory engine.
+- Cross-checked recommendations against agricultural guidelines.
+
+**Stack:** Python · Google Earth Engine · Random Forest · Geospatial AI
+
+### 03. Gas Turbine Energy Yield Prediction
+
+A machine learning solution for predicting gas turbine energy output using operational sensor readings.
+
+**Engineering decisions:**
+
+- Identified and excluded features that could introduce target leakage.
+- Used chronological validation instead of relying on random splits.
+- Compared machine learning models against a linear regression baseline.
+- Investigated residual behaviour and limitations outside the training distribution.
+
+**Results:** R² = 0.983 · MAE = 1.53 MWh · 47% lower MAE than the baseline.
+
+**Stack:** Python · Scikit-learn · Pandas · Random Forest
+
+### 04. DSA Mentor — Personalized DSA Learning Assistant
+
+A Chrome extension concept connecting coding practice with personalized learning and progress tracking.
+
+- Chrome Extension using Manifest V3.
+- React and TypeScript-based interface.
+- Backend integration with SQLite.
+- Designed around coding progress, problem understanding and personalized feedback.
+
+**Stack:** React · TypeScript · Chrome Extensions · Python · SQLite
+
+### 05. SlideFlow AI — AI-Powered Presentation Assistant
+
+A Chrome extension enabling voice and text-based control of Google Slides.
+
+- Integrated speech recognition and typed commands.
+- Connected Google Slides API for presentation operations.
+- Used Gemini for AI-powered command interpretation.
+- Integrated OAuth authentication.
+
+**Stack:** JavaScript · Gemini API · Google Slides API · Web Speech API
+
+### 06. Intelligent Code Reviewer & Explainer
+
+An AI-powered CLI application designed to explain and review code using Gemini.
+
+- Integrated LLM-powered code analysis.
+- Used validated structured outputs.
+- Added rich terminal rendering for readable responses.
+
+**Stack:** Python · Gemini API · CLI Development
+
+---
+
+## Currently Exploring
+
+- Agentic AI and multi-agent system design.
+- Advanced RAG architectures and retrieval evaluation.
+- Backend architecture and scalable distributed systems.
+- Snowflake and modern data engineering.
+- Deep learning optimization and diffusion-based generative models.
+- AI evaluation, guardrails and observability.
+
+## My Engineering Approach
+
+```python
+def engineering_mindset(problem):
+    understand(problem)
+    design_architecture(problem)
+
+    solution = build(problem)
+
+    test_edge_cases(solution)
+    evaluate(solution)
+    improve(solution)
+
+    return ship(solution)
+```
+
+- **Problem first:** Understand the actual requirement before choosing technology.
+- **Architecture matters:** Build modular systems with clear responsibilities.
+- **Measure outcomes:** Evaluate models and systems instead of relying on assumptions.
+- **Think about failure:** Edge cases, reliability and limitations are part of engineering.
+- **Keep learning:** Explore, experiment and improve continuously.
+
+---
+
+\<p align="center">
+&#x20; \<b>Building systems. Exploring intelligence. Engineering impact.\</b>
+\</p>
+
+\<p align="center">
+&#x20; Let's connect and create something meaningful.
+\</p>
